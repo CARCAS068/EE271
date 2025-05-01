@@ -1,0 +1,392 @@
+{
+    "Misc": {
+        "daidir": "simv.daidir",
+        "cwd": "/home/users/ccarrete/EE271project/rasterizer-fall-2024",
+        "csrc": "csrc",
+        "csrc_abs": "/home/users/ccarrete/EE271project/rasterizer-fall-2024/csrc",
+        "daidir_abs": "/home/users/ccarrete/EE271project/rasterizer-fall-2024/simv.daidir",
+        "default_output_dir": "csrc",
+        "archive_dir": "archive.0"
+    },
+    "MlibObjs": {},
+    "PrevCompiledModules": {},
+    "PEModules": [],
+    "NameTable": {
+        "_vcs_unit__4140305405": [
+            "_vcs_unit__4140305405",
+            "INiNY",
+            "module",
+            1
+        ],
+        "dff2_0000_0000": [
+            "dff2_0000_0000",
+            "m1pCR",
+            "module",
+            9
+        ],
+        "dff2_0002_0001": [
+            "dff2_0002_0001",
+            "mv96h",
+            "module",
+            13
+        ],
+        "...MASTER...": [
+            "SIM",
+            "amcQw",
+            "module",
+            39
+        ],
+        "dff3_0000_0002": [
+            "dff3_0000_0002",
+            "gG0sx",
+            "module",
+            19
+        ],
+        "dff_0000_0002": [
+            "dff_0000_0002",
+            "xKfGv",
+            "module",
+            22
+        ],
+        "std": [
+            "std",
+            "reYIK",
+            "module",
+            2
+        ],
+        "dff2_0003": [
+            "dff2_0003",
+            "FMRfU",
+            "module",
+            8
+        ],
+        "dff2_0000": [
+            "dff2_0000",
+            "HpNpL",
+            "module",
+            5
+        ],
+        "dff2_0001_0000": [
+            "dff2_0001_0000",
+            "tpBAT",
+            "module",
+            10
+        ],
+        "rast_params": [
+            "rast_params",
+            "mT84W",
+            "module",
+            3
+        ],
+        "dff_retime_0000": [
+            "dff_retime_0000",
+            "Qaq0g",
+            "module",
+            26
+        ],
+        "bbox_0000": [
+            "bbox_0000",
+            "d5BPu",
+            "module",
+            4
+        ],
+        "top_rast": [
+            "top_rast",
+            "xFwH6",
+            "module",
+            37
+        ],
+        "dff_0000_0005": [
+            "dff_0000_0005",
+            "qncW9",
+            "module",
+            24
+        ],
+        "dff2_0001": [
+            "dff2_0001",
+            "YYTYE",
+            "module",
+            6
+        ],
+        "smpl_cnt_sb": [
+            "smpl_cnt_sb",
+            "hVvAG",
+            "module",
+            34
+        ],
+        "dff3_0000_0001": [
+            "dff3_0000_0001",
+            "RmIf7",
+            "module",
+            18
+        ],
+        "dff2_0001_0001": [
+            "dff2_0001_0001",
+            "UfTMx",
+            "module",
+            11
+        ],
+        "dff2_0002": [
+            "dff2_0002",
+            "yW5CM",
+            "module",
+            7
+        ],
+        "dff2_0002_0000": [
+            "dff2_0002_0000",
+            "KUIDG",
+            "module",
+            12
+        ],
+        "rast": [
+            "rast",
+            "NNwFS",
+            "module",
+            28
+        ],
+        "dff2_0003_0000": [
+            "dff2_0003_0000",
+            "zxvEq",
+            "module",
+            14
+        ],
+        "dff3_0001_0000": [
+            "dff3_0001_0000",
+            "aWGfp",
+            "module",
+            21
+        ],
+        "dff3_0000": [
+            "dff3_0000",
+            "Fgck4",
+            "module",
+            15
+        ],
+        "zbuff": [
+            "zbuff",
+            "K6ha2",
+            "module",
+            38
+        ],
+        "perf_monitor": [
+            "perf_monitor",
+            "wiPAj",
+            "module",
+            32
+        ],
+        "dff3_0001": [
+            "dff3_0001",
+            "wrGcc",
+            "module",
+            16
+        ],
+        "dff3_0000_0000": [
+            "dff3_0000_0000",
+            "EJn6A",
+            "module",
+            17
+        ],
+        "rast_driver": [
+            "rast_driver",
+            "ZD3VR",
+            "module",
+            33
+        ],
+        "dff_0000_0003": [
+            "dff_0000_0003",
+            "ACtd6",
+            "module",
+            23
+        ],
+        "dff3_0000_0003": [
+            "dff3_0000_0003",
+            "fjDt2",
+            "module",
+            20
+        ],
+        "dff_0000_0006": [
+            "dff_0000_0006",
+            "KE3qb",
+            "module",
+            25
+        ],
+        "hash_jtree": [
+            "hash_jtree",
+            "sE4tC",
+            "module",
+            27
+        ],
+        "sampletest": [
+            "sampletest",
+            "gPJxK",
+            "module",
+            29
+        ],
+        "test_iterator_0000": [
+            "test_iterator_0000",
+            "adgUT",
+            "module",
+            30
+        ],
+        "bbx_sb": [
+            "bbx_sb",
+            "a8g0Z",
+            "module",
+            31
+        ],
+        "smpl_sb": [
+            "smpl_sb",
+            "xTIPv",
+            "module",
+            35
+        ],
+        "testbench": [
+            "testbench",
+            "iAVhC",
+            "module",
+            36
+        ]
+    },
+    "stat": {
+        "ru_self_cgstart": {
+            "ru_utime_sec": 0.57175100000000001,
+            "ru_nvcsw": 459,
+            "ru_stime_sec": 0.076577000000000006,
+            "ru_majflt": 0,
+            "ru_maxrss_kb": 93988,
+            "ru_minflt": 7971,
+            "ru_nivcsw": 20
+        },
+        "nMops": 45477,
+        "ru_childs_cgstart": {
+            "ru_utime_sec": 0.015249,
+            "ru_nvcsw": 35,
+            "ru_stime_sec": 0.043806999999999999,
+            "ru_majflt": 0,
+            "ru_maxrss_kb": 91300,
+            "ru_minflt": 1835,
+            "ru_nivcsw": 3
+        },
+        "nQuads": 19181,
+        "mop/quad": 2.3709399927011106,
+        "ru_self_end": {
+            "ru_utime_sec": 1.2048479999999999,
+            "ru_nvcsw": 642,
+            "ru_stime_sec": 0.12357899999999999,
+            "ru_majflt": 0,
+            "ru_maxrss_kb": 102228,
+            "ru_minflt": 9324,
+            "ru_nivcsw": 25
+        },
+        "totalObjSize": 1268859,
+        "CodeGen(%)": 52.54579830816833,
+        "ru_childs_end": {
+            "ru_utime_sec": 0.015249,
+            "ru_nvcsw": 35,
+            "ru_stime_sec": 0.043806999999999999,
+            "ru_majflt": 0,
+            "ru_maxrss_kb": 91300,
+            "ru_minflt": 1835,
+            "ru_nivcsw": 3
+        },
+        "mopSpeed": 71832.594373374071,
+        "Frontend(%)": 47.45420169183167,
+        "outputSizePerQuad": 66.151869037067925,
+        "quadSpeed": 30297.095073898632,
+        "peak_mem_kb": 216412
+    },
+    "CompileStatus": "Successful",
+    "LVLData": [
+        "SIM"
+    ],
+    "CompileStrategy": "fullobj",
+    "CurCompileUdps": {},
+    "CurCompileModules": [
+        "...MASTER...",
+        "...MASTER...",
+        "_vcs_unit__4140305405",
+        "_vcs_unit__4140305405",
+        "std",
+        "std",
+        "rast_params",
+        "rast_params",
+        "bbox_0000",
+        "bbox_0000",
+        "dff2_0000",
+        "dff2_0000",
+        "dff2_0001",
+        "dff2_0001",
+        "dff2_0002",
+        "dff2_0002",
+        "dff2_0003",
+        "dff2_0003",
+        "dff2_0000_0000",
+        "dff2_0000_0000",
+        "dff2_0001_0000",
+        "dff2_0001_0000",
+        "dff2_0001_0001",
+        "dff2_0001_0001",
+        "dff2_0002_0000",
+        "dff2_0002_0000",
+        "dff2_0002_0001",
+        "dff2_0002_0001",
+        "dff2_0003_0000",
+        "dff2_0003_0000",
+        "dff3_0000",
+        "dff3_0000",
+        "dff3_0001",
+        "dff3_0001",
+        "dff3_0000_0000",
+        "dff3_0000_0000",
+        "dff3_0000_0001",
+        "dff3_0000_0001",
+        "dff3_0000_0002",
+        "dff3_0000_0002",
+        "dff3_0000_0003",
+        "dff3_0000_0003",
+        "dff3_0001_0000",
+        "dff3_0001_0000",
+        "dff_0000_0002",
+        "dff_0000_0002",
+        "dff_0000_0003",
+        "dff_0000_0003",
+        "dff_0000_0005",
+        "dff_0000_0005",
+        "dff_0000_0006",
+        "dff_0000_0006",
+        "dff_retime_0000",
+        "dff_retime_0000",
+        "hash_jtree",
+        "hash_jtree",
+        "rast",
+        "rast",
+        "sampletest",
+        "sampletest",
+        "test_iterator_0000",
+        "test_iterator_0000",
+        "bbx_sb",
+        "bbx_sb",
+        "perf_monitor",
+        "perf_monitor",
+        "rast_driver",
+        "rast_driver",
+        "smpl_cnt_sb",
+        "smpl_cnt_sb",
+        "smpl_sb",
+        "smpl_sb",
+        "testbench",
+        "testbench",
+        "top_rast",
+        "top_rast",
+        "zbuff",
+        "zbuff"
+    ],
+    "SIMBData": {
+        "out": "amcQwB.o",
+        "archive": "archive.0/_3754135_archive_1.a",
+        "bytes": 143373
+    },
+    "CompileProcesses": [
+        "cgproc.3754135.json"
+    ]
+}
